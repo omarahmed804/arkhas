@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T06:11:37.476Z",
+  "updatedAt": "2026-12-23T13:58:34.357Z",
   "industries": [
     {
       "id": "ind-gaming",
@@ -561,8 +561,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 61990
         },
         {
@@ -585,9 +585,9 @@
           "inStock": false,
           "freeShipping": true,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 62000,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -792,8 +792,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 55990
         },
         {
@@ -807,6 +807,18 @@
           "updatedAt": "2026-11-23T15:40:00.000Z",
           "lastCheckedAt": "2026-11-23T15:40:00.000Z",
           "lastCheckError": "مفاتيح Amazon API مش متضافة في GitHub Secrets"
+        },
+        {
+          "storeId": "xprs",
+          "price": 50555,
+          "linkType": "website",
+          "url": "https://myxprs.com/products/sony-playstation-5-slim-digital-edition-1year-warranty",
+          "inStock": true,
+          "freeShipping": false,
+          "deliveryEta": "حسب المتجر",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
+          "autoDiscovered": true
         }
       ],
       "priceHistory": [
@@ -987,8 +999,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 102990
         },
         {
@@ -1204,8 +1216,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "gamesworld",
@@ -1217,7 +1229,7 @@
           "deliveryEta": "2–4 أيام",
           "updatedAt": "2026-11-22T19:00:00.000Z",
           "needsCheck": true,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "lastCheckError": "المتجر بيمنع المتابعة الآلية (403)"
         },
         {
@@ -1228,8 +1240,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 35990
         },
         {
@@ -1241,8 +1253,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -1435,8 +1447,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "shamy",
@@ -1446,8 +1458,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 24990
         },
         {
@@ -1483,8 +1495,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -1666,7 +1678,7 @@
           "deliveryEta": "استلام من الفرع",
           "updatedAt": "2026-11-22T19:00:00.000Z",
           "needsCheck": true,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "lastCheckError": "المتجر بيمنع المتابعة الآلية (503)"
         },
         {
@@ -1678,8 +1690,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -1861,7 +1873,7 @@
           "deliveryEta": "2–4 أيام",
           "updatedAt": "2026-11-22T19:00:00.000Z",
           "needsCheck": true,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "lastCheckError": "المتجر بيمنع المتابعة الآلية (403)"
         },
         {
@@ -1872,8 +1884,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 19990
         },
         {
@@ -1884,9 +1896,9 @@
           "inStock": true,
           "freeShipping": true,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 22600,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -2089,8 +2101,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -2136,8 +2148,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         },
         {
@@ -2149,8 +2161,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -2332,7 +2344,7 @@
           "deliveryEta": "2–4 أيام",
           "updatedAt": "2026-11-22T19:00:00.000Z",
           "needsCheck": true,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "lastCheckError": "المتجر بيمنع المتابعة الآلية (403)"
         },
         {
@@ -2343,8 +2355,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -2378,8 +2390,8 @@
           "url": "https://kimostore.net/products/sony-dualsense-edge-wireless-controller-for-ps5",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "variantId": "47605478195456"
         }
       ],
@@ -2561,7 +2573,7 @@
           "deliveryEta": "2–4 أيام",
           "updatedAt": "2026-11-22T19:00:00.000Z",
           "needsCheck": true,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "lastCheckError": "المتجر بيمنع المتابعة الآلية (403)"
         },
         {
@@ -2574,7 +2586,7 @@
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
           "updatedAt": "2026-12-19T21:27:10.384Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "lastCheckError": "المتجر بيمنع المتابعة الآلية (403)"
         },
         {
@@ -2608,8 +2620,8 @@
           "url": "https://shamystores.com/products/xbox-series-x-controller-41017003057549",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 4340
         }
       ],
@@ -2791,7 +2803,7 @@
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
           "updatedAt": "2026-12-19T21:27:10.384Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "lastCheckError": "المتجر بيمنع المتابعة الآلية (403)"
         }
       ],
@@ -2934,7 +2946,7 @@
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
           "updatedAt": "2026-12-19T21:27:10.384Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "lastCheckError": "المتجر بيمنع المتابعة الآلية (403)"
         }
       ],
@@ -2985,8 +2997,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "vodafone",
@@ -2997,8 +3009,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "raya",
@@ -3009,8 +3021,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "3–5 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "kimo",
@@ -3020,8 +3032,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "noon",
@@ -3223,8 +3235,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -3282,8 +3294,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -3307,7 +3319,7 @@
           "deliveryEta": "2–4 أيام",
           "updatedAt": "2026-11-22T19:00:00.000Z",
           "needsCheck": true,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "lastCheckError": "المتجر بيمنع المتابعة الآلية (403)"
         },
         {
@@ -3318,9 +3330,9 @@
           "inStock": true,
           "freeShipping": true,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 2900,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "kimo",
@@ -3329,8 +3341,8 @@
           "url": "https://kimostore.net/products/logitech-g502-hero-wired-gaming-mouse-25600dpi",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 2399
         }
       ],
@@ -3523,8 +3535,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "noon",
@@ -3545,8 +3557,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "kimo",
@@ -3555,8 +3567,8 @@
           "url": "https://kimostore.net/products/keyboard-redragon-k552-kumara-wired-gaming-english",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "compumarts",
@@ -3565,8 +3577,8 @@
           "url": "https://www.compumarts.com/products/redragon-k552-mechanical-gaming-keyboard-backlit",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -3744,8 +3756,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "shamy",
@@ -3756,8 +3768,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "vodafone",
@@ -3768,8 +3780,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "dream2000",
@@ -3779,9 +3791,9 @@
           "inStock": true,
           "freeShipping": true,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 3300,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -3793,7 +3805,7 @@
           "deliveryEta": "1–3 أيام",
           "updatedAt": "2026-12-20T12:32:24.827Z",
           "oldPrice": 3750,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "lastCheckError": "المتجر بيمنع المتابعة الآلية (403)"
         },
         {
@@ -3993,8 +4005,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "games2egypt",
@@ -4004,8 +4016,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "jumia",
@@ -4046,7 +4058,7 @@
           "freeShipping": false,
           "deliveryEta": "1–3 أيام",
           "updatedAt": "2026-12-20T12:32:24.827Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "lastCheckError": "المتجر بيمنع المتابعة الآلية (403)"
         },
         {
@@ -4240,7 +4252,7 @@
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
           "updatedAt": "2026-11-25T08:45:34.307Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "lastCheckError": "الصفحة مش موجودة (404) — الرابط محتاج تحديث"
         },
         {
@@ -4252,7 +4264,7 @@
           "freeShipping": false,
           "deliveryEta": "1–3 أيام",
           "updatedAt": "2026-12-20T12:32:24.827Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "lastCheckError": "المتجر بيمنع المتابعة الآلية (403)"
         }
       ],
@@ -4418,8 +4430,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "noon",
@@ -4595,8 +4607,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -4607,7 +4619,7 @@
           "freeShipping": false,
           "deliveryEta": "1–3 أيام",
           "updatedAt": "2026-12-20T12:32:24.827Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "lastCheckError": "المتجر بيمنع المتابعة الآلية (403)"
         },
         {
@@ -4806,8 +4818,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "noon",
@@ -4984,8 +4996,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -5172,8 +5184,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -5371,8 +5383,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "noon",
@@ -5548,8 +5560,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -5725,8 +5737,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -5926,8 +5938,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -6103,8 +6115,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -6315,8 +6327,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -6503,8 +6515,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "noon",
@@ -6680,8 +6692,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "noon",
@@ -6867,8 +6879,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -7066,8 +7078,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -7254,8 +7266,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "noon",
@@ -7431,8 +7443,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -7620,8 +7632,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -7830,8 +7842,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -8031,8 +8043,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -8231,8 +8243,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -8430,8 +8442,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -8641,8 +8653,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -8830,8 +8842,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "gamesworld",
@@ -9064,8 +9076,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -9262,8 +9274,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -9462,8 +9474,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -9662,8 +9674,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -9862,8 +9874,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -10063,8 +10075,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -10259,8 +10271,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -10469,8 +10481,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -10656,8 +10668,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -10859,8 +10871,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -11057,8 +11069,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -11244,8 +11256,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -11444,8 +11456,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -11643,8 +11655,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -11819,8 +11831,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -12018,8 +12030,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -12219,8 +12231,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -12406,8 +12418,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -12594,8 +12606,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -12793,8 +12805,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -12982,8 +12994,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -13170,8 +13182,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -13369,8 +13381,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -13546,8 +13558,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -13746,8 +13758,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -13945,8 +13957,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -14159,8 +14171,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "dream2000",
@@ -14170,9 +14182,9 @@
           "inStock": true,
           "freeShipping": true,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 4800,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "shamy",
@@ -14182,9 +14194,9 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 3940,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "games2egypt",
@@ -14194,8 +14206,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "gamesworld",
@@ -14407,8 +14419,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -14444,8 +14456,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 62990
         }
       ],
@@ -14574,8 +14586,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -14611,8 +14623,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -14649,7 +14661,7 @@
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
           "updatedAt": "2026-12-10T03:16:46.238Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 54490,
           "lastCheckError": "الصفحة مش موجودة (404) — الرابط محتاج تحديث"
         }
@@ -14807,8 +14819,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 39990
         },
         {
@@ -14978,8 +14990,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -15015,8 +15027,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -15061,8 +15073,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -15238,8 +15250,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -15412,8 +15424,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -15604,8 +15616,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -15785,8 +15797,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "games2egypt",
@@ -15796,8 +15808,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "noon",
@@ -15983,7 +15995,7 @@
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
           "updatedAt": "2026-11-27T21:25:37.088Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "lastCheckError": "الصفحة مش موجودة (404) — الرابط محتاج تحديث"
         },
         {
@@ -15994,8 +16006,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -16156,8 +16168,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [],
@@ -19092,8 +19104,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -19138,8 +19150,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ]
@@ -19313,8 +19325,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -19522,8 +19534,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 2440
         },
         {
@@ -19732,8 +19744,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -19929,8 +19941,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "noon",
@@ -20115,8 +20127,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -20313,7 +20325,7 @@
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
           "updatedAt": "2026-11-25T08:45:34.307Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "lastCheckError": "الصفحة مش موجودة (404) — الرابط محتاج تحديث"
         },
         {
@@ -20510,8 +20522,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -20707,8 +20719,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -20916,8 +20928,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -21113,8 +21125,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -21310,8 +21322,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -21518,8 +21530,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -21726,8 +21738,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -21934,8 +21946,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "egygamer",
@@ -22143,8 +22155,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -22220,8 +22232,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ]
     },
@@ -22394,8 +22406,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ]
     },
@@ -22568,8 +22580,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ]
     },
@@ -22742,8 +22754,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ]
     },
@@ -22917,7 +22929,7 @@
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
           "updatedAt": "2026-11-27T21:25:37.088Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "lastCheckError": "الصفحة مش موجودة (404) — الرابط محتاج تحديث"
         }
       ]
@@ -23092,7 +23104,7 @@
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
           "updatedAt": "2026-11-27T08:44:47.940Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "lastCheckError": "الصفحة مش موجودة (404) — الرابط محتاج تحديث"
         }
       ]
@@ -23267,7 +23279,7 @@
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
           "updatedAt": "2026-11-27T08:44:47.940Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "lastCheckError": "الصفحة مش موجودة (404) — الرابط محتاج تحديث"
         }
       ]
@@ -23321,8 +23333,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ]
     },
@@ -23375,8 +23387,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ]
     },
@@ -23429,8 +23441,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ]
     },
@@ -23563,9 +23575,9 @@
           "inStock": true,
           "freeShipping": true,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 6300,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "match": {
@@ -23615,8 +23627,8 @@
           "inStock": true,
           "freeShipping": true,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "amazon-eg",
@@ -23637,8 +23649,8 @@
           "url": "https://shamystores.com/products/ps5-dualsense-controller-remix-green",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "xprs",
@@ -23649,8 +23661,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -23832,8 +23844,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -24002,8 +24014,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -24172,8 +24184,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -24342,8 +24354,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -24512,8 +24524,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -24682,8 +24694,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -24852,8 +24864,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -25022,8 +25034,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -25193,7 +25205,7 @@
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
           "updatedAt": "2026-12-16T08:40:30.594Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "lastCheckError": "الصفحة مش موجودة (404) — الرابط محتاج تحديث"
         }
       ],
@@ -25239,7 +25251,7 @@
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
           "updatedAt": "2026-12-05T20:38:55.069Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "lastCheckError": "الصفحة مش موجودة (404) — الرابط محتاج تحديث"
         }
       ],
@@ -25401,8 +25413,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -25487,8 +25499,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -25581,8 +25593,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -25675,8 +25687,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -25765,8 +25777,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -25855,8 +25867,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -25945,8 +25957,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 44990
         }
       ],
@@ -25998,8 +26010,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": []
@@ -26043,8 +26055,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": []
@@ -26088,8 +26100,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 34390
         }
       ],
@@ -26134,8 +26146,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "خلال 48 ساعة",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 15250
         }
       ],
@@ -26179,8 +26191,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "noon",
@@ -26373,8 +26385,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "noon",
@@ -26554,8 +26566,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "noon",
@@ -26736,8 +26748,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "noon",
@@ -26929,8 +26941,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "noon",
@@ -27110,8 +27122,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "noon",
@@ -27291,8 +27303,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "noon",
@@ -27485,8 +27497,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "noon",
@@ -27678,8 +27690,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "noon",
@@ -27872,8 +27884,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "noon",
@@ -28089,8 +28101,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -28278,8 +28290,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "2–4 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -29324,8 +29336,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -29466,8 +29478,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -29636,8 +29648,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "فوري (كود)",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -29818,8 +29830,8 @@
           "url": "https://www.compumarts.com/products/samsung-odyssey-g5-g50d-27-qhd-180hz-ips-gaming-monitor-egypt",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -30005,8 +30017,8 @@
           "url": "https://www.compumarts.com/products/benq-zowie-xl2411k-tn-144hz-dyac-24-inch-gaming-monitor-for-esports",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -30367,8 +30379,8 @@
           "url": "https://dream2000.com/products/xiaomi-gaming-monitor-g27i-2026-27-full-hd-fast-ips-gaming-monitor",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 9900
         }
       ],
@@ -30558,8 +30570,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -30747,8 +30759,8 @@
           "url": "https://www.compumarts.com/products/lenovo-legion-r32qc-30-curved-qhd-180hz-gaming-monitor",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "dream2000",
@@ -30757,8 +30769,8 @@
           "url": "https://dream2000.com/products/lenovo-legion-r32qc-30-monitor-gaming-31-5-qhd-180hz-67c8gac1eu-black",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 18000
         }
       ],
@@ -30945,8 +30957,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -31132,8 +31144,8 @@
           "url": "https://www.compumarts.com/products/logitech-g-pro-x-superlight-2-lightspeed-wireless-gaming-mouse-white-910-006638-44000-dpi-8000hz-egypt",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "kimo",
@@ -31143,8 +31155,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -31348,8 +31360,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "kimo",
@@ -31358,8 +31370,8 @@
           "url": "https://kimostore.net/products/logitech-g305-lightspeed-wireless-gaming-mouse-12000dpi-black",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "variantId": "45200197320960",
           "oldPrice": 2250
         },
@@ -31370,8 +31382,8 @@
           "url": "https://www.compumarts.com/products/logitech-g305-lightspeed-wireless-programmable-12000-dpi",
           "inStock": false,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "variantId": "43620158505109",
           "oldPrice": 2799
         },
@@ -31384,8 +31396,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -31571,8 +31583,8 @@
           "url": "https://www.compumarts.com/products/razer-deathadder-essential-white-wired-gaming-mouse",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -32306,8 +32318,8 @@
           "url": "https://www.compumarts.com/products/redragon-k617-fizz-60-wired-rgb-gaming-keyboard",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "variantId": "43709054386325"
         }
       ],
@@ -32506,8 +32518,8 @@
           "url": "https://kimostore.net/products/logitech-g213-prodigy-wired-gaming-keyboard-english",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "compumarts",
@@ -32516,8 +32528,8 @@
           "url": "https://www.compumarts.com/products/logitech-g213-rgb-gaming-keyboard",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "xprs",
@@ -32527,8 +32539,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -33081,8 +33093,8 @@
           "url": "https://shamystores.com/products/disc-drive-for-ps5-digital-edition-consoles",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -33268,8 +33280,8 @@
           "url": "https://shamystores.com/products/xbox-series-controller-robot-white",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 4340
         }
       ],
@@ -33470,8 +33482,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -33671,8 +33683,8 @@
           "url": "https://shamystores.com/products/ps5-dualsense-wireless-controller-cosmic-red",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 4940
         },
         {
@@ -33684,8 +33696,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -33886,8 +33898,8 @@
           "url": "https://shamystores.com/products/ps5-dualsense-wireless-controller-volcanic-red",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 5040
         },
         {
@@ -33898,8 +33910,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -34103,8 +34115,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -34308,8 +34320,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -34512,20 +34524,20 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 84049,
           "installment": true,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "kimo",
           "price": 58444,
           "linkType": "website",
           "url": "https://kimostore.net/products/lenovo-loq-15irx9-laptop-intel-core-i5-13450hx-16gb-ram-m-2-nvme-512gb-nvidia-rtx-3050-6gb-15-6-inch-fhd-ips-144hz-la1-ai-chip-loq-m100-rgb-mouse-luna-grey",
-          "inStock": true,
+          "inStock": false,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "compumarts",
@@ -34534,8 +34546,8 @@
           "url": "https://www.compumarts.com/products/lenovo-loq-15iax9-83dv012aed-i5-13450hx-rtx-3050-16gb-512gb-144hz-egypt",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "dream2000",
@@ -34544,8 +34556,8 @@
           "url": "https://dream2000.com/products/lenovo-laptop-i5-13450hx-16gb-512ssd-rtx3050-15-6-fhd-83dv012aed-loq-15iax9-luna-grey",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 71900
         }
       ],
@@ -34918,8 +34930,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -35122,8 +35134,8 @@
           "url": "https://kimostore.net/products/hp-victus-15-fa2038ne-gaming-laptop-intel-core-i5-13420h-8gb-ram-m-2-nvme-512gb-nvidia-rtx-2050-4gb-15-6-inch-fhd-ips-144hz-mica-silver",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -35325,8 +35337,8 @@
           "url": "https://kimostore.net/products/hp-victus-15-fa2013dx-gaming-laptop-intel-core-i5-13420h-8gb-ram-m-2-nvme-512gb-nvidia-rtx-3050-6gb-15-6-inch-fhd-ips-144hz-win11-mica-silver",
           "inStock": false,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "compumarts",
@@ -35335,8 +35347,8 @@
           "url": "https://www.compumarts.com/products/hp-victus-15-fa2013dx-gaming-laptop-intel-core-i5-13420h-8gb-ram-512gb-ssd-nvidia-geforce-rtx-3050-6gb-15-6-fhd-144hz-windows-11",
           "inStock": false,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -35527,8 +35539,8 @@
           "url": "https://www.compumarts.com/products/hp-victus-15-rtx-4050-i5-gaming-laptop",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "kimo",
@@ -35538,8 +35550,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -36102,8 +36114,8 @@
           "url": "https://www.compumarts.com/products/asus-tuf-gaming-f16-fx608jmi-rtx-5060-egypt",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "xprs",
@@ -36113,8 +36125,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -36307,8 +36319,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -36861,8 +36873,8 @@
           "url": "https://kimostore.net/products/msi-cyborg-15-a13ve-laptop-intel-core-i7-13620h-16gb-ram-m-2-nvme-512gb-nvidia-rtx-4050-gddr6-15-6-inch-fhd-ips-144hz-translucent-black",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "xprs",
@@ -36872,8 +36884,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -37244,8 +37256,8 @@
           "url": "https://kimostore.net/products/dell-g15-5530-gaming-laptop-intel-core-i5-13450hx-16gb-ram-m-2-nvme-512gb-nvidia-rtx-3050-6gb-15-6-inch-fhd-120hz-ubuntu-gray",
           "inStock": false,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -37449,10 +37461,10 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 35349,
           "installment": true,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "compumarts",
@@ -37461,8 +37473,8 @@
           "url": "https://www.compumarts.com/products/lenovo-ideapad-slim-3-15iru8-82x700bvps-egypt",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -37844,8 +37856,8 @@
           "url": "https://dream2000.com/products/lenovo-ideapad-slim-3-laptop-intel-core-i7-13620h-8gb-ram-512gb-ssd-uhd-graphics-15-3-inch-wuxga-display-83k100f1ed-luna-grey",
           "inStock": false,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 55200
         }
       ],
@@ -38048,8 +38060,8 @@
           "url": "https://dream2000.com/products/lenovo-ideapad-slim-3-15iph11-intel-core-ultra-5-322-16gb-ram-512gb-ssd-intel-graphics-dos-luna-grey-83ur00bked",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 55200
         },
         {
@@ -38060,8 +38072,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -39607,10 +39619,10 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 192699,
           "installment": true,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -40179,8 +40191,8 @@
           "url": "https://dream2000.com/products/galaxy-s25-fe",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "variantId": "47061144699019",
           "oldPrice": 51600
         }
@@ -40587,6 +40599,20 @@
           "updatedAt": "2026-11-23T16:10:00.000Z",
           "oldPrice": 24444,
           "installment": true
+        },
+        {
+          "storeId": "dream2000",
+          "price": 23990,
+          "oldPrice": 28800,
+          "linkType": "website",
+          "url": "https://dream2000.com/products/galaxy-a36-5g",
+          "variantId": "47060898644107",
+          "inStock": true,
+          "freeShipping": false,
+          "deliveryEta": "حسب المتجر",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
+          "autoDiscovered": true
         }
       ],
       "priceHistory": [
@@ -40972,8 +40998,8 @@
           "url": "https://kimostore.net/products/samsung-galaxy-a16-dual-sim-128gb-4gb-ram-6-7-inch-4g-lte-black",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "variantId": "46912177733888",
           "oldPrice": 12500
         },
@@ -40984,8 +41010,8 @@
           "url": "https://dream2000.com/products/galaxy-a16-2-html",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "variantId": "47060644397195",
           "oldPrice": 15600
         },
@@ -40998,8 +41024,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -41211,10 +41237,10 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 136899,
           "installment": true,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "tradeline",
@@ -41224,7 +41250,8 @@
           "inStock": false,
           "freeShipping": false,
           "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckError": "الصفحة مش موجودة (404) — الرابط محتاج تحديث"
         },
         {
           "storeId": "dream2000",
@@ -41233,8 +41260,8 @@
           "url": "https://dream2000.com/products/iphone-17-pro-max-2-years-warranty",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "variantId": "51327782584459",
           "oldPrice": 114000
         }
@@ -41454,7 +41481,7 @@
           "updatedAt": "2026-12-22T00:45:17.999Z",
           "oldPrice": 125399,
           "installment": true,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "lastCheckError": "مش لاقي السعر في الصفحة (ممكن تكون صفحة قسم مش منتج)"
         },
         {
@@ -41465,7 +41492,8 @@
           "inStock": false,
           "freeShipping": false,
           "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckError": "الصفحة مش موجودة (404) — الرابط محتاج تحديث"
         },
         {
           "storeId": "dream2000",
@@ -41474,8 +41502,8 @@
           "url": "https://dream2000.com/products/iphone-17-pro-2-years-warranty",
           "inStock": false,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "variantId": "47061101379723",
           "oldPrice": 107900
         }
@@ -41689,8 +41717,8 @@
           "url": "https://kimostore.net/products/apple-iphone-17-256gb-8gb-ram-6-3-inch-5g",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "variantId": "49778437947648",
           "oldPrice": 81400
         },
@@ -41701,8 +41729,8 @@
           "url": "https://tradelinestores.com/products/iphone-17-mg6n4af-a",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "dream2000",
@@ -41711,8 +41739,8 @@
           "url": "https://dream2000.com/products/iphone-17-2-years-warranty",
           "inStock": false,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "variantId": "47061102952587",
           "oldPrice": 94600
         }
@@ -41925,10 +41953,10 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 101449,
           "installment": true,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "tradeline",
@@ -41937,8 +41965,8 @@
           "url": "https://tradelinestores.com/products/iphone-16-myed3zd-a",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "dream2000",
@@ -41947,8 +41975,8 @@
           "url": "https://dream2000.com/products/iphone-16",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "variantId": "47060780220555",
           "oldPrice": 81600
         }
@@ -42149,10 +42177,10 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 87599,
           "installment": true,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "tradeline",
@@ -42161,8 +42189,8 @@
           "url": "https://tradelinestores.com/products/iphone-15-mtp03aa-a",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "dream2000",
@@ -42171,8 +42199,8 @@
           "url": "https://dream2000.com/products/iphone-15",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "variantId": "47060414595211",
           "oldPrice": 70200
         }
@@ -42703,9 +42731,9 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 17299,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "tradeline",
@@ -42714,8 +42742,8 @@
           "url": "https://tradelinestores.com/products/airpods-pro-3-mfhp4ze-a",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -42887,9 +42915,9 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 14199,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "tradeline",
@@ -42898,8 +42926,8 @@
           "url": "https://tradelinestores.com/products/airpods-4-mxp63ze-a",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -43253,9 +43281,9 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 23499,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -43791,9 +43819,9 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 2549,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "tradeline",
@@ -43802,8 +43830,8 @@
           "url": "https://tradelinestores.com/products/sony-wh-ch520-wireless-headphones-blue",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -43985,9 +44013,9 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 2699,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -44361,8 +44389,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -44557,9 +44585,9 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 10199,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "tradeline",
@@ -44568,8 +44596,8 @@
           "url": "https://tradelinestores.com/products/jbl-flip-7-portable-bluetooth-speaker-squad",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "xprs",
@@ -44580,8 +44608,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -44765,8 +44793,8 @@
           "url": "https://kimostore.net/products/jbl-go-4-waterproof-portable-bluetooth-speaker",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "variantId": "45783775314176",
           "oldPrice": 3000
         },
@@ -44780,7 +44808,7 @@
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
           "updatedAt": "2026-12-08T18:42:05.895Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true,
           "lastCheckError": "الصفحة مش موجودة (404) — الرابط محتاج تحديث"
         },
@@ -44794,8 +44822,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         },
         {
@@ -44806,8 +44834,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -45003,8 +45031,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         },
         {
@@ -45016,8 +45044,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -45214,8 +45242,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -45408,9 +45436,9 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 1299,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "dream2000",
@@ -45421,8 +45449,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "kimo",
@@ -45431,8 +45459,8 @@
           "url": "https://kimostore.net/products/anker-soundcore-r50i-vi-a3969d21-earbuds-white",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -45788,9 +45816,9 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "1–3 أيام",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 2799,
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "kimo",
@@ -45799,8 +45827,8 @@
           "url": "https://kimostore.net/products/huawei-freebuds-se-3-t0016-earbuds-black",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -45998,8 +46026,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         },
         {
@@ -46012,8 +46040,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -46202,8 +46230,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -47096,8 +47124,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -47456,8 +47484,8 @@
           "url": "https://kimostore.net/products/philips-air-fryer-essential-xl-hd9270-90-6-2l-2000w",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 7700
         }
       ],
@@ -49536,8 +49564,8 @@
           "url": "https://kimostore.net/products/philips-wet-dry-shaver-series-1000-s1151",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -50912,8 +50940,8 @@
           "url": "https://kimostore.net/products/kenwood-blender-blm45-720ss-2l-1000w",
           "inStock": false,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -51617,8 +51645,8 @@
           "url": "https://kimostore.net/products/moulinex-blender-lm207125-france-2l-700w",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         },
         {
           "storeId": "dream2000",
@@ -51629,8 +51657,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -52152,8 +52180,8 @@
           "url": "https://dream2000.com/products/tp-link-300-mbps-wireless-n-router-tl-wr840n-white",
           "inStock": false,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "oldPrice": 900
         }
       ],
@@ -52333,8 +52361,8 @@
           "url": "https://kimostore.net/products/tp-link-tl-mr6400-4g-router-4-port-2-antenna-sim-ca",
           "inStock": true,
           "freeShipping": false,
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z"
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z"
         }
       ],
       "priceHistory": [
@@ -53167,8 +53195,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         },
         {
@@ -53179,8 +53207,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -53332,8 +53360,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         },
         {
@@ -53344,8 +53372,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -53495,8 +53523,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         },
         {
@@ -53507,8 +53535,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -53658,8 +53686,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         },
         {
@@ -53670,8 +53698,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -53821,8 +53849,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         },
         {
@@ -53833,8 +53861,8 @@
           "inStock": false,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -53984,8 +54012,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         },
         {
@@ -53996,8 +54024,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
@@ -54148,8 +54176,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         },
         {
@@ -54160,8 +54188,8 @@
           "inStock": true,
           "freeShipping": false,
           "deliveryEta": "حسب المتجر",
-          "updatedAt": "2026-12-23T06:11:37.476Z",
-          "lastCheckedAt": "2026-12-23T06:11:37.476Z",
+          "updatedAt": "2026-12-23T13:58:34.357Z",
+          "lastCheckedAt": "2026-12-23T13:58:34.357Z",
           "autoDiscovered": true
         }
       ],
